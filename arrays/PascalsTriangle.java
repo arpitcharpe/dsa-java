@@ -17,4 +17,7 @@ class PascalsTriangle {
         }
         return ans;
     }
+    void main() {
+        System.out.println(generate(5));
+    }
 }
