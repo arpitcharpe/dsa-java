@@ -1,5 +1,5 @@
 package arrays;
-// An array is monotonic if it is monotone increasing or monotone decreasing (strictly increasing or decreasing).
+// An array is monotonic if it is monotone increasing or monotone decreasing (non-decreasing or non-increasing).
 public class MonotonicArray {
     public boolean isMonotonic(int[] nums) {
         boolean inc = true;

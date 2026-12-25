@@ -1,3 +1,5 @@
+package arrays;
+
 class RearrangeArrayBySign {
     public static int[] rearrangeArray(int[] nums) {
         int[] res = new int[nums.length];
@@ -17,7 +19,7 @@ class RearrangeArrayBySign {
         return res;
     }
 
-    static void main() {
+    public static void main(String[] args) {
         int[] a = {-2,-3,-4,2,3,7,-9,6}; //constraint - 1 <= |nums[i]| <= 10^5
 
         int[] result = rearrangeArray(a);

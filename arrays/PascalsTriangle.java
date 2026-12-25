@@ -17,7 +17,8 @@ class PascalsTriangle {
         }
         return ans;
     }
-    void main() {
-        System.out.println(generate(5));
+    public static void main(String[] args) {
+        PascalsTriangle pt = new PascalsTriangle();
+        System.out.println(pt.generate(5));
     }
 }

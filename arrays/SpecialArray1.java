@@ -1,3 +1,5 @@
+package arrays;
+
 class SpecialArray1 {
     public boolean isArraySpecial(int[] nums) {
         for(int i=1; i<nums.length; i++) {
